@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.profile{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 1em;
+    padding-top: .5em;
+}
+
+.img{
+
+     width: 40px;
+    height: 40px;
+     object-fit: cover;
+
+}
+
+
+
+body{
+    background: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     min-height: 100vh;
+     margin: 0;
+}
+
+.prev-card{
+
+    background: hsl(0, 0%, 100%);
+    margin-top: 5em;
+    margin-bottom: 5em;
+    border-radius: 20px;
+    justify-content: center;
+    box-shadow: 8px 8px 0px black;
+    max-width:384px;
+    padding-left: 24px;
+    padding-right: 24px;
+    min-height: fit-content;
+    
+  
+}
+
+.blog{
+
+    margin-top: .5em;
+    align-items: center;
+    border-radius: 5%;
+    justify-content: center;
+    margin-left: .1em;
+    margin-right: .2em;
+    margin-bottom: .2em;
+}
+
+.date{
+    font-weight:600;
+    color: hsl(0, 0%, 7%);
+}
+p{
+    padding-bottom: .5em;
+    padding-top: .5em;
+    font-family: 'figtree';
+    margin: 0;
+    font-weight: 500;
+    color: gray;
+    font-size: 16px;
+}
+
+
+
+h4{
+    background-color: hsl(47, 88%, 63%) ;
+    max-width: fit-content;
+    padding-left: .5em;
+    padding-right: .5em;
+    padding-top: .2em;
+    padding-bottom: .2em;
+    font-family: 'figtree';
+ 
+    
+
+}
+
+h1{
+
+
+    font-family: 'figtree';
+    font-weight: 800;
+    font-size: 25px;
+    text-align: left;
+   
+    
+}
+
+.name{
+    font-family: 'figtree';
+    font-weight: 800;
+    font-size: 16px;
+
+}
+
+.picture{
+
+    border-radius: 12px;
+    padding-top: .5em;
+    padding-bottom: .5em;
+    
+}
+
+@media only screen and (max-width: 375px){
+
+
+
+
+}
+
+
